@@ -62,7 +62,8 @@ portfolio-site/
    - Right-click `index.html` → **Open with Live Server**
 
 ---
-
+## Netlify
+https://vocal-druid-dfe7b7.netlify.app/
 
 
 © 2026 Isha Kumari
