@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Isha Kumari</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container nav">
+    <h2>Isha Kumari</h2>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    <ul id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+
+    <div class="about">
+
+      <img src="images/project3.jpeg" class="about-img">
+
+      <div>
+        <h1>About Me</h1>
+
+        <p>
+          I am an aspiring software engineer passionate about building web applications
+          and solving real-world problems.
+        </p>
+
+        <div class="grid-3">
+
+          <div class="card">
+            <h4>Education</h4>
+            <p>B.Tech Student</p>
+          </div>
+
+          <div class="card">
+            <h4>Focus</h4>
+            <p>Full Stack Development</p>
+          </div>
+
+          <div class="card">
+            <h4>Goal</h4>
+            <p>IT Placement</p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<script>
+  const hamburger = document.getElementById("hamburger");
+  const navLinks = document.getElementById("nav-links");
+  hamburger.addEventListener("click", () => {
+    hamburger.classList.toggle("active");
+    navLinks.classList.toggle("open");
+  });
+</script>
+</body>
+</html>
+
+
